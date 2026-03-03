@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body{
+    line-height: 1.4;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+}
+/*navigation bar*/
+
+.navigation{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    box-shadow: 0 5px 5px rgba(0,0,0,0.1);
+}
+
+.navigation .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.logocontainer img{
+   height: 65px;
+   width: auto;
+   margin-left: 20px;
+    
+}
+
+.baricon{
+    font-size: 25px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+/*hero section*/
+.herosection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:100px;
+    margin:20px
+    
+    
+}
+.herocontent{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.herobutton{
+    background-color: #ff6b00;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.4s ease-in-out;
+}
+.herobutton:hover{
+    background-color: #ff8c33;
+}
+.tag{
+    background-color: green;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    align-self: flex-start;
+}
+.herocontent h1{
+    font-size: 50px;
+    font-weight: 600;
+}
+.herocontent p{
+    font-size: 16px;
+    text-align: center;
+}
+
+@media(max-width: 768px) {
+    .herosection{
+        flex-direction: column;
+        width: 90%;
+    }
+    .herocontent{
+        gap:10px;
+        padding: 10px;
+    }
+    .herocontent h1{
+        font-size: 30px;
+
+    }
+    .heroimage{
+        display: flex;
+        justify-content: center;
+
+    }
+}
+
+.features{
+    margin-top: 100px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+
+    
+    
+}
+.feature:hover{
+   border-radius: 14px;
+   
+    cursor: pointer;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(139, 12, 12, 0.3);
+    transition: all 0.5s ease-in-out;
+}
+.feature{
+    text-align: center;
+    text-transform: uppercase;
+}
+.feature p{
+    text-transform: lowercase;
+}
+
+.divider{
+    border:1px solid #ccc;
+    margin: 20px 0;
+}
+
+
+.menu{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin: 50px 0;
+    align-items: center;
+
+}
+.menutag{
+    align-self:center;
+    background-color: #ff6b00;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 40px;
+}
+
+.grid{
+    display: grid;
+    gap: 10px;
+    grid-template-areas: 
+        "I1 I1 I2 I3"
+        "I1 I1 I2 I7"
+        "I4 I5 I6 I7";
+    
+    
+
+}
+.item1{
+    grid-area:I1;
+}
+.item2{
+    grid-area:I2;
+}
+.item3{
+    grid-area:I3;
+}
+.item4{
+    grid-area:I4;
+}
+.item5{
+    grid-area:I5;
+}
+.item6{
+    grid-area:I6;
+}
+.item7{
+    grid-area:I7;
+}
+.gridimage{
+    border-radius: 15px;
+
+}
+.gridimage:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+.footercontainer{
+    display:flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    background-color: whitesmoke;
+    border-top: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 16px;
+    margin: 20px 0;
+
+    
+
+}
+.footercontainer h2{
+    font-size: 20px;
+   
+   
+}
+.footercontainer:hover{
+    cursor: pointer;
+
+}
+ul{
+    list-style: none;
+}
+
+ul li::before{
+    content: "✓ ";
+    color: green;
+    font-weight: bold;
+}
+
+@media (max-width: 768px){
+    .herosection{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    .herocontent h1{
+        font-size: 32px;
+    }
+    .features{
+        flex-direction: column;
+    }
+    .grid{
+        grid-template-areas:
+            "I1"
+            "I2"
+            "I3"
+            "I4"
+            "I5"
+            "I6"
+            "I7";
+    }
+    .footercontainer{
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px){
+    .menutag{
+        font-size: 24px;
+    }
+}
